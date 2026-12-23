@@ -1,0 +1,8 @@
+{
+  "name": "analyze-this",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Evaluate tools against your work and audit your own AI skills.",
+  "author": {"name": "Mike Leiter"},
+  "repository": "https://github.com/mikeleiterdev/analyze-this-skill"
+}

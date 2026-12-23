@@ -1,0 +1,5 @@
+dist/*
+!dist/analyze-this-plugin.zip
+!dist/analyze-this.zip
+!dist/skill-audit.zip
+.DS_Store
