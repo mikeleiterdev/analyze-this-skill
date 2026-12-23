@@ -25,11 +25,36 @@ To improve your own skill, attach its folder or ZIP and ask **“Use Skill Audit
 
 ## Install
 
-Choose your app below. The [plugin ZIP][bundle] includes both skills. Download it directly without cloning the repository.
+[Download the plugin ZIP][bundle] directly (no Git or cloning needed). It includes both **Analyze This** and **Skill Audit**.
 
-[Claude](#claude) · [ChatGPT](#chatgpt) · [Claude Code](#claude-code) · [OpenAI Codex](#openai-codex) · [Google Antigravity](#google-antigravity) · [Other coding agents](#ask-a-coding-agent-to-install-it)
+**Recommended for any AI app or coding agent:** Start with [Ask your AI to install it](#ask-your-ai-to-install-it) right below. Whether you're in a chat app (Claude, ChatGPT, Gemini) or a coding agent (Claude Code, Codex, Antigravity, Cursor), one prompt lets your AI install both skills permanently — or walk you through the exact manual steps if it can't install directly.
+
+If you prefer manual instructions for a specific app, jump to it below:
+
+- [Ask your AI to install it](#ask-your-ai-to-install-it) *(recommended — works anywhere)*
+- [Claude](#claude)
+- [ChatGPT](#chatgpt)
+- [Claude Code](#claude-code)
+- [OpenAI Codex](#openai-codex)
+- [Google Antigravity](#google-antigravity)
+
+### Ask your AI to install it
+
+1. [Download the plugin ZIP][bundle].
+2. In a chat app, attach the ZIP to a new chat. In a coding agent with local file access, leave it in your Downloads folder (or copy it to the machine where your agent runs).
+3. Paste this prompt:
+
+```text
+Install the Analyze This and Skill Audit skills from analyze-this-plugin.zip
+permanently for my user account (check my attached file or Downloads folder).
+Ask before replacing any existing files. If you can't install them directly
+here, walk me through the manual steps. When done, tell me how to use each
+skill and whether I need to restart.
+```
 
 ### Claude
+
+Use [Ask your AI to install it](#ask-your-ai-to-install-it) above, or upload manually:
 
 [Download the plugin ZIP][bundle]. Keep it zipped. In [Claude](https://claude.ai/plugins), select **Plugins → Add → Upload plugin** and choose the file. Check **Your plugins** for Analyze This.
 
@@ -37,46 +62,36 @@ If your sidebar shows **Customize**, open **Plugins** there and use the custom u
 
 ### ChatGPT
 
-[Download the plugin ZIP][bundle]. On ChatGPT web, open **Plugins → Add ZIP file** and select the ZIP. If the option is missing, check your [workspace permissions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Attaching the ZIP to an ordinary chat does not confirm installation.
+Use [Ask your AI to install it](#ask-your-ai-to-install-it) above, or upload manually:
+
+[Download the plugin ZIP][bundle]. On ChatGPT web, open **Plugins → Add ZIP file** and select the ZIP. If the option is missing, check your [workspace permissions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
 
 ### Claude Code
 
-[Download the plugin ZIP][bundle]. For a [single session](https://code.claude.com/docs/en/cli-reference), open a terminal in the download folder and run the following command.
+Use [Ask your AI to install it](#ask-your-ai-to-install-it) above, or install both skills permanently for your user account manually:
 
-```sh
-claude --plugin-dir ./analyze-this-plugin.zip
-```
-
-In that session, type `/analyze-this:analyze-this` followed by your link and goal. Use `/analyze-this:skill-audit` for the bonus skill. Repeat the launch command next time or use the [coding agent prompt](#ask-a-coding-agent-to-install-it) for a lasting install.
+1. [Download the plugin ZIP][bundle] and unzip it.
+2. Copy the `analyze-this` and `skill-audit` folders from `skills/` into `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
+3. Start a new Claude Code session and run `/skills` to confirm both appear. Invoke them with `/analyze-this` and `/skill-audit`.
 
 ### OpenAI Codex
 
-[Download the plugin ZIP][bundle] and use the [coding agent prompt](#ask-a-coding-agent-to-install-it). To install both skills manually, unzip it and copy the two folders inside `skills/` into `.agents/skills/` in your home folder. Start a fresh Codex session and type `$analyze-this`. [Codex skill locations](https://developers.openai.com/codex/skills)
+Use [Ask your AI to install it](#ask-your-ai-to-install-it) above, or install both skills permanently for your user account manually:
+
+1. [Download the plugin ZIP][bundle] and unzip it.
+2. Copy the `analyze-this` and `skill-audit` folders from `skills/` into `~/.agents/skills/`.
+3. Start a fresh Codex session and type `$analyze-this` or `$skill-audit`. [Codex skill locations](https://developers.openai.com/codex/skills)
 
 ### Google Antigravity
 
-[Download the plugin ZIP][bundle]. Extract it into a folder named `analyze-this` with `plugin.json` directly inside. In the parent folder, run these [Antigravity CLI](https://antigravity.google/docs/plugins/?tab=ide) commands.
+Use [Ask your AI to install it](#ask-your-ai-to-install-it) above, or install permanently via the [Antigravity CLI](https://antigravity.google/docs/plugins/?tab=ide):
+
+1. [Download the plugin ZIP][bundle] and extract it into a folder named `analyze-this` with `plugin.json` directly inside.
+2. From the parent folder, run:
 
 ```sh
 agy plugin install ./analyze-this
 agy plugin list
-```
-
-### Ask a coding agent to install it
-
-Try this in a coding agent that can read your Downloads folder and manage local files. It may need permission. If your agent runs on another computer, transfer the [ZIP][bundle] there first. For browser chats, use the app’s plugin uploader above.
-
-```text
-Find analyze-this-plugin.zip in my Downloads folder. If you can't
-access it or find more than one copy, ask me for the exact path.
-Inspect the archive and confirm it contains Analyze This and Skill Audit.
-Use this app's supported plugin installer for my user account if available.
-Otherwise, install the two folders under skills/ in this app's documented
-user skills directory. Keep their references and folder structure intact.
-Ask before replacing existing files. If neither method is supported,
-stop and tell me which manual step is needed. Tell me where you installed
-each skill, how to invoke it and whether I need to restart. Verify both
-are discoverable if possible and say what you couldn't verify.
 ```
 
 <details>
